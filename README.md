@@ -2,9 +2,9 @@
 
 ### Computer Science & Engineering Student | Aspiring Software Engineer | AI & Full-Stack Development
 
-I'm a Computer Science student at **Amrita Vishwa Vidyapeetham, Amaravati**, passionate about building practical software applications and exploring the intersection of software engineering, artificial intelligence, and data-driven solutions.
+I'm a Computer Science and Engineering student at **Amrita Vishwa Vidyapeetham, Amaravati**, interested in building practical software applications and exploring software engineering, artificial intelligence, and data-driven solutions.
 
-I enjoy turning ideas into working applications, experimenting with emerging technologies, and continuously strengthening my problem-solving skills.
+I enjoy turning ideas into working applications, experimenting with technologies, and steadily strengthening my problem-solving skills.
 
 ---
 
@@ -13,8 +13,8 @@ I enjoy turning ideas into working applications, experimenting with emerging tec
 - 🎓 Pursuing B.Tech in Computer Science and Engineering (2024–2028).
 - 💻 Interested in Software Development, AI/ML, and Full-Stack Engineering.
 - 🧠 Practising Data Structures & Algorithms using Python.
-- 🌱 Currently strengthening my foundations in SQL, backend development, and system design.
-- 🔭 Building **SPAMSHIELD-X**, an intelligent spam and phishing detection system.
+- 🌱 Strengthening my foundations in SQL, backend development, and system design.
+- 🔭 Building **SPAMSHIELD-X**, a hybrid spam and phishing detection system.
 - 🤝 Student Ambassador at Pragms.
 - 🏆 3rd Place – Quantum Horizons: Quantum Computing Bootcamp.
 
@@ -26,6 +26,7 @@ I enjoy turning ideas into working applications, experimenting with emerging tec
 - Python
 - JavaScript
 - SQL
+- Java (practice)
 
 **Frontend Development**
 - HTML5
@@ -41,7 +42,7 @@ I enjoy turning ideas into working applications, experimenting with emerging tec
 - Natural Language Processing
 - Computer Vision
 - Generative AI
-- Google Gemini AI
+- Google Gemini API
 - Hugging Face Transformers
 
 **Databases & Tools**
@@ -56,7 +57,7 @@ I enjoy turning ideas into working applications, experimenting with emerging tec
 
 ### 1. SPAMSHIELD-X | Intelligent Spam & Phishing Detection System
 
-Currently developing a hybrid detection system combining machine learning, transformer-based NLP, and URL intelligence to identify suspicious messages and phishing attempts.
+An in-progress hybrid detection system combining a DistilBERT-based text classifier, URL intelligence, and a confidence-aware decision layer to identify suspicious messages and phishing attempts.
 
 **Technologies:** Python, DistilBERT, Machine Learning, NLP, URL Intelligence.
 
@@ -64,9 +65,9 @@ Currently developing a hybrid detection system combining machine learning, trans
 
 ### 2. AI Story Generator
 
-An AI-powered full-stack web application that generates creative stories from user prompts using Google Gemini AI.
+An AI-powered full-stack web application that generates creative stories from user prompts using Google Gemini.
 
-**Features:** Story generation, story history, PDF export, TXT download, and responsive interface.
+**Features:** Story generation, story history, PDF export, TXT download, and a responsive interface.
 
 **Technologies:** Python, FastAPI, JavaScript, HTML, CSS, SQLAlchemy, SQLite, Gemini API.
 
@@ -74,15 +75,15 @@ An AI-powered full-stack web application that generates creative stories from us
 
 ### 3. Multi-Face Detection & Emotion Recognition
 
-A browser-based computer vision application that detects multiple faces, identifies facial landmarks, and recognises facial emotions.
+A browser-based computer vision project for analysing a sample image, detecting faces, locating facial landmarks, and estimating facial expressions. The current implementation is a static-image demo, not a live webcam or identity-recognition system.
 
-**Technologies:** HTML, CSS, JavaScript, face-api.js.
+**Technologies:** HTML, CSS, JavaScript, face detection and landmark models.
 
 [View Repository](https://github.com/ancharishitha7/face-recognisation)
 
 ### 4. Personal Command Center
 
-A responsive productivity dashboard designed to organise daily tasks, habits, notes, and personal workflows.
+A responsive productivity dashboard designed to organise daily tasks, habits, notes, and personal workflows. Data is stored locally in the browser.
 
 **Technologies:** HTML, CSS, JavaScript.
 
@@ -90,7 +91,7 @@ A responsive productivity dashboard designed to organise daily tasks, habits, no
 
 ### 5. Student Marks Management System
 
-A Python application for managing student academic records using CSV file handling.
+A Python command-line application for recording student marks, calculating totals and grades, generating sample records, and searching records using CSV files.
 
 **Technologies:** Python, CSV.
 
@@ -98,7 +99,9 @@ A Python application for managing student academic records using CSV file handli
 
 ### 6. Python Basics Projects
 
-A collection of beginner-friendly Python projects demonstrating programming fundamentals, including conditions, loops, and functions.
+A collection of beginner-friendly Python exercises demonstrating programming fundamentals, including conditions, loops, and functions.
+
+[View Repository](https://github.com/ancharishitha7/Python_Learning_Phase1)
 
 ---
 
